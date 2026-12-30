@@ -10,6 +10,11 @@ updates:
     groups:
       maven-minor-patch:
         update-types: [minor, patch]
+    ignore:
+      # Surefire 3.6+ runs TestNG differently: the tests pass, but the HTML report is no longer written.
+      # An update to 3.6.1 went unnoticed that way (PR #3), because the upload step ignored the missing file.
+      - dependency-name: org.apache.maven.plugins:maven-surefire-plugin
+        versions: [">= 3.6.0"]
 
   - package-ecosystem: github-actions
     directory: "/"

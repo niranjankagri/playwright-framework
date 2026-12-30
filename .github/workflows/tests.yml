@@ -53,6 +53,11 @@ jobs:
       - name: Run the tests
         run: mvn -B test -Dbrowser=${{ matrix.browser }} -Dheadless=true
 
+      # The suite can pass without its report listener, and the upload below only needs one of its paths
+      - name: Check that the HTML report was written
+        if: ${{ !cancelled() }}
+        run: test -s target/surefire-reports/playwright-test-report.html
+
       # Kept even when tests fail, so failures can be analysed
       - name: Keep the report
         if: always()

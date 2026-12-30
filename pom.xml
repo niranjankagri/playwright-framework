@@ -80,8 +80,9 @@
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-surefire-plugin</artifactId>
 				<!-- Stay on 3.5.6: 3.6.0 auto-detects the JUnit Platform provider in this project and then
-				     ignores the TestNG suite file and its listeners (the HTML report is not written) -->
-				<version>3.6.1</version>
+				     ignores the TestNG suite file and its listeners (the HTML report is not written).
+				     Dependabot leaves it alone, see .github/dependabot.yml -->
+				<version>3.5.6</version>
 				<configuration>
 					<parallel>classes</parallel>
 					<threadCount>${threads}</threadCount>
