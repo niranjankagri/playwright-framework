@@ -18,12 +18,14 @@ When a UI test fails, its **screenshot, video and Playwright trace** are kept an
 | | |
 |---|---|
 | Language | Java 17 |
-| Browser and API automation | Playwright for Java 1.65 (Chromium, Firefox, WebKit; `APIRequestContext` for HTTP) |
-| Test runner | TestNG 7.12 (groups, data providers, parallel classes) |
-| JSON | Jackson 2.23 (Java records map to and from JSON) |
+| Browser and API automation | Playwright for Java 1.x (Chromium, Firefox, WebKit; `APIRequestContext` for HTTP) |
+| Test runner | TestNG 7 (groups, data providers, parallel classes) |
+| JSON | Jackson 2 (Java records map to and from JSON) |
 | Build | Maven (Surefire 3.5, kept below 3.6 because that no longer writes the HTML report; exec plugin for the Playwright CLI) |
 | CI | GitHub Actions: one job per browser engine |
 | Report | Custom TestNG `IReporter`: one HTML file with screenshots, videos and traces |
+
+The exact versions are in [pom.xml](pom.xml); Dependabot updates them every month.
 
 ## Project structure
 
