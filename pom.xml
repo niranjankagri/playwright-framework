@@ -38,19 +38,19 @@
 		<dependency>
 			<groupId>com.microsoft.playwright</groupId>
 			<artifactId>playwright</artifactId>
-			<version>1.65.1</version>
+			<version>1.66.1</version>
 		</dependency>
 		<!-- Test runner; also used by the report listener and the step log -->
 		<dependency>
 			<groupId>org.testng</groupId>
 			<artifactId>testng</artifactId>
-			<version>7.12.0</version>
+			<version>7.13.0</version>
 		</dependency>
 		<!-- JSON for API requests and responses (Java records map directly) -->
 		<dependency>
 			<groupId>com.fasterxml.jackson.core</groupId>
 			<artifactId>jackson-databind</artifactId>
-			<version>2.23.0</version>
+			<version>2.23.1</version>
 		</dependency>
 		<!-- Silences the "no SLF4J provider" warning of libraries that log through SLF4J -->
 		<dependency>
@@ -95,7 +95,7 @@
 			<plugin>
 				<groupId>org.codehaus.mojo</groupId>
 				<artifactId>exec-maven-plugin</artifactId>
-				<version>3.7.0</version>
+				<version>3.8.0</version>
 				<configuration>
 					<mainClass>com.microsoft.playwright.CLI</mainClass>
 				</configuration>
